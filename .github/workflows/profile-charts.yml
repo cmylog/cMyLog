@@ -1,4 +1,4 @@
-name: Refresh profile charts and project log
+name: Refresh profile charts
 on:
   push:
     branches: [main]
@@ -14,14 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/project_log.py
       - run: python3 .github/scripts/profile_cards.py
-      - name: Commit updated profile data
+      - name: Commit updated charts
         run: |
-          if ! git diff --quiet -- README.md assets; then
+          if ! git diff --quiet -- assets/register.svg assets/tides.svg; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add README.md assets
-            git commit -m 'Refresh profile charts and project log'
+            git add assets/register.svg assets/tides.svg
+            git commit -m 'Refresh contribution charts'
             git push
           fi
