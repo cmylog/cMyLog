@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 76" width="960" height="228" shape-rendering="crispEdges">
+  <title>A coffee and terminal by the window after sunset</title>
+  <rect width="320" height="76" fill="#24273b"/>
+  <rect x="15" y="4" width="252" height="55" fill="#59516b"/>
+  <rect x="18" y="7" width="246" height="49" fill="#42436c"/>
+  <path fill="#746282" d="M18 30h246v26H18z"/>
+  <path fill="#ffe9b2" d="M207 11h6v2h2v5h-2v2h-6v-2h-2v-5h2z M59 14h1v1h-1z M131 11h2v1h-2z M239 23h1v1h-1z"/>
+  <path fill="#51526f" d="m18 43 42-17 20 9 38-16 41 21 30-14 37 14 38-17v33H18z"/>
+  <path fill="#344358" d="m18 48 47-12 39 10 34-13 38 11 29-7 31 7 28-10v22H18z"/>
+  <path fill="#213740" d="m18 53 54-6 43 5 48-7 49 5 52-8v14H18z"/>
+  <path fill="#efc892" d="M167 45h2v1h-2z M171 46h2v1h-2z M218 46h2v1h-2z"/>
+  <path fill="#484459" d="M91 7h3v49h-3z M184 7h3v49h-3z M11 57h261v4H11z"/>
+  <path fill="#976f61" d="M0 65h320v3H0z"/><path fill="#644c50" d="M0 68h320v4H0z"/>
+  <rect x="41" y="33" width="54" height="29" rx="1" fill="#161e2b"/>
+  <rect x="44" y="36" width="48" height="22" fill="#29434a"/>
+  <path fill="#aedbc4" d="m48 39 4 3-4 3v-2l1-1-1-1z M54 44h4v1h-4z M48 48h21v1H48z M48 51h11v1H48z"/>
+  <path fill="#191e2a" d="M65 62h6v2h7v1H58v-1h7z M85 64h23v1H85z"/>
+  <path fill="#d89b77" d="M118 56h10v8h-10z M128 57h4v5h-4v-1h2v-3h-2z"/>
+  <path fill="#b4a7ad" d="M122 51h1v3h-1z M123 48h1v3h-1z"/>
+</svg>
