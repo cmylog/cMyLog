@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 315" role="img">
+<title>North Sea journal — a windswept voyager above a Nordic fjord</title>
+<defs>
+<linearGradient id="dawn" x2="1" y2=".65"><stop stop-color="#142e3d"/><stop offset=".55" stop-color="#537873"/><stop offset="1" stop-color="#d6ad80"/></linearGradient>
+<linearGradient id="cloak" x2=".8" y2="1"><stop stop-color="#426661"/><stop offset=".6" stop-color="#243f43"/><stop offset="1" stop-color="#102731"/></linearGradient>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="m0 6 6-6" stroke="#0e222b" opacity=".25"/></pattern>
+</defs>
+<rect width="1000" height="315" fill="url(#dawn)"/>
+<circle cx="594" cy="115" r="48" fill="#ffdca1" opacity=".86"/>
+<path d="m0 137 96-50 73 27 70-42 51 31 60-18 83 37 71-30 79 42 92-61 68 47 96-52 161 49v82H0" fill="#647e76"/>
+<path d="m0 140 104-33 34 13 62-27 59 26 46-12 73 34 82-21 62 24 74-20 49 12 53-22 68 16 78-42 156 35v64H0" fill="#36565a"/>
+<path d="M0 151q104-21 240 2t276 1 279-1 205-14v176H0" fill="#203e49"/>
+<g fill="none" stroke="#a2c1ad" opacity=".55"><path d="m421 173 108-2 46 3 59-2m-156 12 54 2 56-1m-23 11 61-3m-251 31 87-2m-35 10 34 1m76 23 55-3m-402 20 66-1m-85 9 32-1"/><path d="M503 161h124m-109 4h70" stroke="#ffcf91"/></g>
+<g transform="translate(440 91) scale(.7)"><path d="M63 8v121m-2-109L8 120m57-88 70 86" fill="none" stroke="#3c3933" stroke-width="2"/>
+<path d="M31 24q41 8 77 0-13 38 1 65-42 10-84-1 11-25 6-64" fill="#d8b386"/><path d="M42 27h10q4 36-6 65l-10-2q10-28 6-63m30 3h11q-4 35 2 61l-11 2q-7-34-2-63" fill="#aa6551"/>
+<path d="M0 105q10 18 30 17h73q21 1 29-20 3 26-29 36H34Q8 134 0 105" fill="#141f29"/></g>
+<!-- Original cel-shaded portrait: profile, loose hair, wool mantle and brass clasp. -->
+<g stroke="#283438" stroke-linejoin="round" stroke-width="2">
+<path d="m805 143-3 50-38 40 62 31 80-49-34-84" fill="#ad765e"/>
+<path d="m795 161 16 14 31-2 21-18-27 40-33 13z" fill="#85584e" stroke="none"/>
+<path d="M767 63q10-44 66-41 70 7 62 77l-20 48-29 26-34 4-22-9-5-15-11-3 3-10-15-4 12-21-4-17z" fill="#eac09a"/>
+<path d="m770 92 28 3 17 10-17 5-18-7-6 13-3-16m27 24 15-8-12 18-13 4m36-60 42 6-15 43-17 21-18 7 17-32z" fill="#d59d7b" stroke="none"/>
+<path d="m775 95 28 3-10-8z" fill="#795942"/><path d="m776 104 21 1-11 5-7-1" fill="#f6debc"/><path d="m782 104 5 1-2 5-4-2z" fill="#374848"/>
+<path d="m778 145 13-2m-8 9 8-1m15-21 13-16m-6 18 11-15" fill="none" stroke="#9f7366" stroke-width="1.5"/>
+<path d="M751 78q0-35 30-52l-20-1 35-14-7-9 24 7 15-9 8 6 20-5-3 8q29-6 49 14l19 8-12 1 27 26-19-5 33 40-23-10 25 37-23-11 13 27-15-7 11 26-23-12-5 17-14-29-7 17-9-36-8 24-4-31-14 24 4-47-19 20 3-35-21 36 4-33-23 29 5-26-21 24 4-22-20 12z" fill="#c79c6c"/>
+<path d="m760 66 25-29 26-13-22 20-16 32 28-33 31-21-20 25-17 29 35-38 15-10-12 27-18 28 33-38 12-9-15 31 24-23-8 39 19-39 9 15-4-24-22-17-47-8-37 9z" fill="#ecd09a" stroke="none"/>
+<path d="m875 62-9 44 12-16-1 23 10-21 4 16 5-28 9 22-4-34 17 20-7-22" fill="none" stroke="#a67e58"/>
+<path d="m783 190 42 7 46-26 40 8 17 18 49 19 30 39v65H677l18-57 35-31z" fill="url(#cloak)"/>
+<path d="m733 229 47-39 41 13 50-32 47 9-34 22-52 36-60-11-50 22z" fill="#729082"/>
+<path d="m783 193 42 15 60-31-39 36-18 11-49-11-27 4z" fill="#48675e" stroke="none"/>
+<path d="m830 240 54-32 42-18 39 22-49-7-43 18-33 47-13 49h-39z" fill="#29494c"/>
+<path d="m750 242-39 68m66-67-31 73m156-101-34 41-17 58m61-91-23 38m40-50 16 41" fill="none" stroke="#759286" opacity=".5"/>
+<path d="m695 276 42-43-26 69-7 13h-26zm217-36 31-23 32 14 25 27v57h-93z" fill="url(#hatch)" stroke="none"/>
+<circle cx="796" cy="231" r="11" fill="#c9a66f"/><circle cx="796" cy="231" r="6" fill="#56685b"/><path d="m788 238 18-14" stroke="#ead296"/>
+</g>
+<path d="M0 0h426l-89 315H0z" fill="#112c36" opacity=".73"/>
+<g fill="#fae5bd" font-family="monospace"><text x="37" y="50" font-size="13" letter-spacing="3">CMYLOG   /   NORTH SEA JOURNAL</text><text x="32" y="157" font-family="Georgia,serif" font-size="72">b-log_</text><text x="38" y="194" font-size="19">life happens, i log.</text><path d="M38 249h50" stroke="#d6b379"/><text x="38" y="278" font-size="13" letter-spacing="2">FEDORA   /   BACKEND   /   COFFEE</text></g>
+</svg>

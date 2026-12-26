@@ -1,29 +1,63 @@
-# b-log_
+<img src="assets/voyager.svg" width="100%" alt="b-log_ · North Sea journal. A windswept voyager looks across a fjord toward a longship.">
 
-> life happens, i log.
+<h1 align="center">Hey, I’m b-log_ ☕</h1>
+<p align="center">Backend engineering on Fedora. Notes on the things I had to figure out twice.</p>
+<p align="center">
+  <a href="https://t.me/cMyLog"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-234b54?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>
+  <a href="https://x.com/cMyLog1"><img alt="X · cMyLog1" src="https://img.shields.io/badge/X-%40cMyLog1-203239?style=flat-square&amp;logo=x"></a>
+  <a href="https://github.com/cmylog?tab=repositories"><img alt="Browse source" src="https://img.shields.io/badge/GitHub-browse_source-425b50?style=flat-square&amp;logo=github"></a>
+</p>
+<p align="center"><a href="#crew-card">About</a> · <a href="#ships-register">Stats</a> · <a href="#workbench">Tools</a> · <a href="#in-the-dock">Projects</a> · <a href="#field-notes">Notes</a> · <a href="#after-hours">Anime</a></p>
 
-[![Northbound: a longship beneath the northern lights. Enter the field station.](docs/northbound.svg)](https://cmylog.github.io/cMyLog/)
+## Crew card
 
-`backend engineering` · `fedora linux` · `localhost`
+<table><tr><td>
 
-**[Enter the field station →](https://cmylog.github.io/cMyLog/)** or jump straight to a room:
+```console
+$ cat ~/.profile
+handle     b-log_
+port       localhost
+system     Fedora Linux
+focus      backend engineering
+fuel       coffee
+off duty   anime, countryside, philosophy
+```
 
-| Destination | What you can do |
+</td><td>
+
+**From the desk**
+
+A request comes in. A handler runs. A database does something expensive. That space between “it works” and *why* it works is where the notes start.
+
+[Open the backend notebook ↗](https://github.com/cmylog/myNotes/tree/main/backend-from-first-principles)
+
+</td></tr></table>
+
+## Ship’s register
+
+<img src="assets/register.svg" width="100%" alt="Four metrics from my public GitHub calendar: total contributions, active days, longest run, and busiest day.">
+<img src="assets/tides.svg" width="100%" alt="Line chart of my daily GitHub contributions over the last 30 days.">
+
+<sub>Drawn from my public GitHub contribution calendar. The register covers the displayed year; the tide table zooms into the last 30 days.</sub>
+
+## Workbench
+
+| Languages on deck | Where they show up |
 | :--- | :--- |
-| [01 · Project dock](https://cmylog.github.io/cMyLog/projects.html) | Filter public projects by language and browse their source. |
-| [02 · Reading room](https://cmylog.github.io/cMyLog/library.html) | Search individual notes on backends, AI agents, system design, and more. |
-| [03 · Signal room](https://cmylog.github.io/cMyLog/signals.html) | Compare repository languages and study topics, then inspect recent commits. |
-| [04 · Vinland Saga](https://cmylog.github.io/cMyLog/vinland.html) | Explore a spoiler-light field guide and test your lore in three questions. |
+| ![Go](https://img.shields.io/badge/Go-214754?logo=go&logoColor=83d5df) ![TypeScript](https://img.shields.io/badge/TypeScript-214754?logo=typescript&logoColor=9fcaff) | The two sides of [pirlo](https://github.com/cmylog/pirlo), a monorepo starter. |
+| ![Python](https://img.shields.io/badge/Python-214754?logo=python&logoColor=f0cf83) | The [backend notes exporter](https://github.com/cmylog/myNotes/blob/main/scripts/export_backend.py) and the charts on this profile. |
+| ![Fedora](https://img.shields.io/badge/Fedora-214754?logo=fedora&logoColor=afd5ff) ![Git](https://img.shields.io/badge/Git-214754?logo=git&logoColor=f29a78) ![GitHub Actions](https://img.shields.io/badge/Actions-214754?logo=githubactions&logoColor=a6dccc) | Daily environment, version history, and the scheduled job that refreshes this log. |
 
-## /builds
+## In the dock
 
-- **[pirlo](https://github.com/cmylog/pirlo)** — start here for the code: a Go + TypeScript monorepo starter.
-- **[myNotes](https://github.com/cmylog/myNotes)** — start here for the thinking: study notes on system design and software performance.
-- **[obsidian-notes](https://github.com/cmylog/obsidian-notes)** — browse personal Obsidian notes and code snippets in a web reader.
+| Berth | Project | Open the hatch |
+| :--- | :--- | :--- |
+| `01 / STARTER` | **[pirlo](https://github.com/cmylog/pirlo)** | Explore the [apps](https://github.com/cmylog/pirlo/tree/main/apps) or jump straight to the [shared packages](https://github.com/cmylog/pirlo/tree/main/packages). |
+| `02 / STUDY` | **[myNotes](https://github.com/cmylog/myNotes)** | Follow a request from HTTP through routing, storage, caching, and background jobs. |
+| `03 / READER` | **[obsidian-notes](https://github.com/cmylog/obsidian-notes)** | A personal notes and snippets collection with a web reader. |
+| `04 / APP` | **[lockin-app](https://github.com/cmylog/lockin-app)** | Browse the TypeScript app and its [commit history](https://github.com/cmylog/lockin-app/commits). |
 
-## /logs
-
-One commit per project, most recent first.
+### Latest transmissions
 
 <!-- log:start -->
 <ul>
@@ -33,21 +67,46 @@ One commit per project, most recent first.
 </ul>
 <!-- log:end -->
 
-## /after-hours
+## Field notes
 
-**On deck: *Vinland Saga*.** The longships get you in the door. The question that sticks around: what does strength look like when nobody is fighting?
+Three reading routes through my notebook. Open a shelf to see what’s inside.
 
-<details>
-<summary>Board the longship · one spoiler-free lore question</summary>
+<details open><summary><b>01 · Trace a backend request</b></summary>
 
-**Who created the manga?** Makoto Yukimura. [Try the full lore check →](https://cmylog.github.io/cMyLog/vinland.html#quiz)
+[HTTP](https://github.com/cmylog/myNotes/tree/main/backend-from-first-principles/05%20HTTP%20for%20Backend%20Engineers) → [Routing](https://github.com/cmylog/myNotes/tree/main/backend-from-first-principles/06%20Routing) → [Postgres](https://github.com/cmylog/myNotes/tree/main/backend-from-first-principles/12%20Databases%20with%20Postgres) → [Caching](https://github.com/cmylog/myNotes/tree/main/backend-from-first-principles/13%20Caching)
+
+</details>
+<details><summary><b>02 · Look inside an AI agent</b></summary>
+
+Start with [how a model uses a computer](https://github.com/cmylog/myNotes/blob/main/ai-agents/01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md), then read [how agents see a desktop through its accessibility tree](https://github.com/cmylog/myNotes/blob/main/ai-agents/02%20-%20How%20AI%20Agents%20Read%20the%20Desktop%20-%20The%20Accessibility%20Tree.md).
+
+</details>
+<details><summary><b>03 · Figure out why it’s slow</b></summary>
+
+Browse the [software performance shelf](https://github.com/cmylog/myNotes/tree/main/software-performance), then trace the bottleneck back to a design choice with the [system design notes](https://github.com/cmylog/myNotes/tree/main/system-design).
 
 </details>
 
-## /environment
+## After hours
 
-`Fedora` · `Linux` · `Git` · `Coffee`
+<img src="assets/northbound.svg" width="100%" alt="A striped longship sail under the northern lights.">
 
-[Telegram](https://t.me/cMyLog) · [X](https://x.com/cMyLog1)
+### Vinland Saga · the watch log
 
-*one commit at a time.*
+The detail to watch is the horizon. To Leif it’s a route he remembers. To young Thorfinn it’s a place he’s only heard about. Same stretch of water; entirely different map.
+
+| On the shelf | Field note |
+| :--- | :--- |
+| **Creator** | Makoto Yukimura |
+| **First watch** | Season 1 → Season 2. Let the second season find its own pace. |
+| **Something to listen for** | Who gets to finish telling a story at the dinner table, and who interrupts? |
+
+<details><summary><b>Dockside trivia · Who tells young Thorfinn about Vinland?</b></summary>
+
+**Leif Erikson.** The idea of a shore beyond the sea reaches Thorfinn through a traveller’s story.
+
+</details>
+
+---
+
+<p align="center"><i>life happens, i log.</i><br><sub>localhost · end of transmission</sub></p>
