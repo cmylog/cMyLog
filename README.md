@@ -22,6 +22,8 @@ role       backend engineer
 system     Fedora Linux
 host       localhost
 stack      Go · TypeScript · PostgreSQL
+tools      kitty · Neovim · tmux · git · fzf
+ai subs    Claude · Codex
 off duty   anime, countryside, philosophy
 fuel       coffee
 status     building, breaking, learning
@@ -65,6 +67,7 @@ I’m working toward backend engineering — mostly Go, TypeScript, and PostgreS
 | :--- | :--- |
 | **Backend engineering** | Building reliable APIs and services with Go, TypeScript, and PostgreSQL. |
 | **System design** | Learning how services fit together before adding more moving parts. |
+| **AI agents** | Harnesses, MCP, local models, and how agents actually use a computer. |
 | **Writing to learn** | Turning what I figure out into notes I can come back to later. |
 
 ## What I’m learning
