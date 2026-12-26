@@ -2,11 +2,18 @@
 
 > life happens, i log.
 
-![Pixel-art terminal and coffee mug by a window overlooking moonlit hills](assets/night-shift.svg)
+[![Northbound: a longship beneath the northern lights. Enter the field station.](docs/northbound.svg)](https://cmylog.github.io/cMyLog/)
 
 `backend engineering` · `fedora linux` · `localhost`
 
-Just someone curious about how things work. Building things, breaking things, learning from both.
+**[Enter the field station →](https://cmylog.github.io/cMyLog/)** or jump straight to a room:
+
+| Destination | What you can do |
+| :--- | :--- |
+| [01 · Project dock](https://cmylog.github.io/cMyLog/projects.html) | Filter public projects by language and browse their source. |
+| [02 · Reading room](https://cmylog.github.io/cMyLog/library.html) | Search individual notes on backends, AI agents, system design, and more. |
+| [03 · Signal room](https://cmylog.github.io/cMyLog/signals.html) | Compare repository languages and study topics, then inspect recent commits. |
+| [04 · Vinland Saga](https://cmylog.github.io/cMyLog/vinland.html) | Explore a spoiler-light field guide and test your lore in three questions. |
 
 ## /builds
 
@@ -28,14 +35,12 @@ One commit per project, most recent first.
 
 ## /after-hours
 
-**Countryside anime pick: *Laid-Back Camp*.** Half the pleasure is watching someone make a hot meal outside while the light changes over the lake.
+**On deck: *Vinland Saga*.** The longships get you in the door. The question that sticks around: what does strength look like when nobody is fighting?
 
 <details>
-<summary>Open the rainy-evening watchlist</summary>
+<summary>Board the longship · one spoiler-free lore question</summary>
 
-- *Non Non Biyori* — for rice fields, the walk home from school, and whole afternoons with nowhere to be.
-- *Mushishi* — for mountain villages and strange things that reward a closer look.
-- *Barakamon* — for an island full of people who won't let a calligrapher work in peace.
+**Who created the manga?** Makoto Yukimura. [Try the full lore check →](https://cmylog.github.io/cMyLog/vinland.html#quiz)
 
 </details>
 

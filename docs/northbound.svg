@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" role="img">
+<title>Northbound — a longship under the northern lights</title>
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#102c33"/><stop offset="1" stop-color="#44675e"/></linearGradient><linearGradient id="sail"><stop stop-color="#c15d45"/><stop offset="1" stop-color="#db9270"/></linearGradient></defs>
+<rect width="960" height="226" fill="url(#sky)"/>
+<path d="M430 0Q590 100 720 35T960 22V0Q800 5 712 15T532 0" fill="#8ac4a7" opacity=".32"/>
+<circle cx="848" cy="51" r="23" fill="#ffdc9d"/>
+<path d="m0 153 85-28 71 13 88-40 120 54 110-25 84 16 130-71 75 46 44-24 153 53v79H0" fill="#344f51"/>
+<path d="m0 163 124-18 131 20 148-22 145 20 127-31 76 18 110-40 99 25v91H0" fill="#203e43"/>
+<path d="M0 173q150-12 340-1t335 0 285-2v56H0" fill="#152e35"/>
+<g fill="none" stroke="#92b0a3" opacity=".45"><path d="M650 200h125m-55 8h89m46-27h55m-689 13h94m-83 8h38"/></g>
+<g transform="translate(648 42)"><path d="M91 14v116" stroke="#e0c296" stroke-width="4"/><path d="M51 33h84q-12 36 2 67H51q-12-35 0-67" fill="url(#sail)"/><path d="M65 33h13q-12 33 0 67H65q-12-34 0-67m29-67h13q-12 33 0 67H94q-12-34 0-67" fill="#edc59a"/><path d="m52 34-32 89m115-89 22 87" fill="none" stroke="#cebc95"/><path d="M9 107q12 23 36 22h92q22-3 27-22l6-1q-4 35-40 40H51q-27-3-42-39" fill="#ac7553"/><g fill="#505e55" stroke="#ebba83"><circle cx="68" cy="133" r="6"/><circle cx="85" cy="133" r="6"/><circle cx="102" cy="133" r="6"/><circle cx="119" cy="133" r="6"/></g></g>
+<g fill="#ffedc9" font-family="monospace"><text x="44" y="49" font-size="14" letter-spacing="3">CMYLOG  /  FIELD STATION 01</text><text x="42" y="114" font-family="Georgia,serif" font-size="61">Northbound.</text><text x="45" y="149" font-size="16">backend engineering · fedora · coffee</text></g>
+</svg>
