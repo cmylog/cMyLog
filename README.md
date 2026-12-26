@@ -125,9 +125,7 @@ I keep my notes public in **[myNotes](https://github.com/cmylog/myNotes)**. Six 
 
 <img src="assets/northbound.svg" width="100%" alt="A striped longship sail under the northern lights.">
 
-<p align="center"><sub>One quote that stuck</sub></p>
-<h1 align="center">“I have no enemies.”</h1>
-<p align="center"><b>— Thorfinn</b></p>
+<img src="assets/quote.svg" width="100%" alt="One quote that stuck: “I have no enemies.” — Thorfinn">
 
 ---
 

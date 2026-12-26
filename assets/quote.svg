@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img">
+  <title>“I have no enemies.” — Thorfinn</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2="1"><stop stop-color="#12333c"/><stop offset=".6" stop-color="#102c35"/><stop offset="1" stop-color="#183f43"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#e8b978" stop-opacity=".18"/><stop offset="1" stop-color="#e8b978" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="248" rx="18" fill="url(#field)" stroke="#426568" stroke-width="1.5"/>
+  <circle cx="500" cy="120" r="260" fill="url(#glow)"/>
+  <text x="92" y="208" font-family="Georgia,serif" font-size="190" fill="#e8b978" opacity=".12">“</text>
+  <text x="845" y="200" font-family="Georgia,serif" font-size="190" fill="#e8b978" opacity=".12">”</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#e8bd85" text-anchor="middle">
+    <text x="500" y="47" font-size="12" letter-spacing="3">ONE QUOTE THAT STUCK</text>
+    <path d="M448 64h29m46 0h29" fill="none" stroke="#d7ad78" stroke-width="1" opacity=".6"/>
+    <circle cx="500" cy="64" r="2.5" fill="#d7ad78"/>
+  </g>
+  <text x="500" y="143" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="67" fill="#f7e7c6">“I have no enemies.”</text>
+  <text x="500" y="187" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#e8bd85">— Thorfinn</text>
+  <path d="M444 212h112" stroke="#426568" stroke-width="1.5"/>
+</svg>
