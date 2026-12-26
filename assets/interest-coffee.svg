@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img">
+  <title>A warm cup of coffee with rising steam</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#201c22"/><stop offset="1" stop-color="#3c2b28"/></linearGradient>
+    <linearGradient id="cup" x2="1" y2="1"><stop stop-color="#3b7777"/><stop offset="1" stop-color="#153d48"/></linearGradient>
+    <radialGradient id="brew" cx=".4" cy=".35"><stop stop-color="#d39b6c"/><stop offset=".65" stop-color="#8b5739"/><stop offset="1" stop-color="#5a3427"/></radialGradient>
+    <linearGradient id="saucer" x2="0" y2="1"><stop stop-color="#d8bea0"/><stop offset="1" stop-color="#836c5d"/></linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#wall)"/>
+  <circle cx="288" cy="82" r="108" fill="#b97653" opacity=".17"/>
+  <path d="M0 173h400v47H0z" fill="#2a1e1e"/>
+  <path d="M0 173h400" stroke="#876954" stroke-width="2"/>
+  <g fill="#6e5144" opacity=".35"><path d="M11 190h66m142 5h163m-71-11h54"/></g>
+  <!-- Steam -->
+  <g fill="none" stroke="#efd5b7" stroke-linecap="round" opacity=".65">
+    <path d="M153 85q-20-23 3-42t0-28" stroke-width="3"/>
+    <path d="M182 79q-21-22 2-41t2-35" stroke-width="3.5"/>
+    <path d="M212 85q-18-24 4-40t-1-25" stroke-width="2.5"/>
+  </g>
+  <!-- Saucer -->
+  <ellipse cx="191" cy="189" rx="113" ry="19" fill="#0a0f14" opacity=".7"/>
+  <ellipse cx="186" cy="180" rx="108" ry="20" fill="url(#saucer)" stroke="#e6d1b5" stroke-width="1.5"/>
+  <ellipse cx="186" cy="177" rx="73" ry="11" fill="#8d7869"/>
+  <!-- Cup handle -->
+  <path d="M264 125q48-14 45 17-4 28-51 25" fill="none" stroke="#2d6068" stroke-width="16" stroke-linecap="round"/>
+  <path d="M267 125q37-7 34 19-4 19-42 22" fill="none" stroke="#7fb0a6" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+  <!-- Cup body -->
+  <path d="M108 112q4 65 35 70h83q31-8 37-70z" fill="url(#cup)" stroke="#1a3f4b" stroke-width="2"/>
+  <path d="M121 130q-1 34 40 45" fill="none" stroke="#7fb6ad" stroke-width="2" opacity=".42"/>
+  <ellipse cx="185" cy="113" rx="77" ry="20" fill="#dfc4a2" stroke="#24606a" stroke-width="4"/>
+  <ellipse cx="185" cy="113" rx="67" ry="14" fill="url(#brew)"/>
+  <path d="M132 111q27-15 62-8 34 6 48 6-18 8-56 9-37 1-54-7z" fill="#e0b487" opacity=".42"/>
+  <!-- Beans -->
+  <g fill="#5c3528" stroke="#bc8161" stroke-width="1.3">
+    <ellipse cx="63" cy="190" rx="9" ry="5" transform="rotate(-24 63 190)"/>
+    <ellipse cx="75" cy="179" rx="8" ry="4.5" transform="rotate(22 75 179)"/>
+    <ellipse cx="315" cy="187" rx="9" ry="5" transform="rotate(19 315 187)"/>
+    <ellipse cx="328" cy="176" rx="8" ry="4.5" transform="rotate(-28 328 176)"/>
+    <ellipse cx="300" cy="197" rx="7" ry="4" transform="rotate(10 300 197)"/>
+  </g>
+  <g fill="none" stroke="#40271f" stroke-width="1.1">
+    <path d="M57 189q6-1 11 2m1-12q5-1 9 0m236 5q6 0 12 3m-2-11q5 0 9-2m-30 16q5-1 9 1"/>
+  </g>
+  <g fill="#e6c49e" opacity=".3"><circle cx="41" cy="47" r="1.2"/><circle cx="337" cy="54" r="1"/><circle cx="367" cy="110" r="1.1"/></g>
+</svg>

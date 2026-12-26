@@ -1,12 +1,20 @@
 """Draw the README's contribution cards using the unauthenticated public calendar."""
 import re
+import time
 from datetime import date
 from pathlib import Path
 from urllib.request import Request, urlopen
 
 request = Request("https://github.com/users/cmylog/contributions", headers={"Accept-Language": "en"})
-with urlopen(request, timeout=30) as response:
-    calendar = response.read().decode()
+for attempt in range(3):
+    try:
+        with urlopen(request, timeout=30) as response:
+            calendar = response.read().decode()
+        break
+    except OSError:
+        if attempt == 2:
+            raise
+        time.sleep(4 * (attempt + 1))
 cells = re.findall(r'data-date="([\d-]+)"\s+id="([^"]+)"', calendar)
 tips = dict(re.findall(r'<tool-tip\b[^>]*\bfor="([^"]+)"[^>]*>\s*(No|[\d,]+) contributions? on ', calendar))
 days = sorted((date.fromisoformat(day), int(tips[key].replace(",", "")) if tips[key] != "No" else 0)
@@ -30,13 +38,23 @@ streak = longest = 0
 for count in counts:
     streak = streak + 1 if count else 0
     longest = max(longest, streak)
-metrics = [("Contributions", sum(counts)), ("Active days", sum(bool(c) for c in counts)),
-           ("Longest run", f"{longest} days"), ("Peak day", max(counts))]
-body = text(26, 32, "SHIP'S REGISTER   /   PUBLIC CONTRIBUTION YEAR", 15, "#94c6b8")
-for i, (label, value) in enumerate(metrics):
-    x = 26 + i * 194
-    body += text(x, 82, value, 34) + text(x, 110, label, 15)
-card("register.svg", 135, "Contribution totals, active days, longest streak and peak day", body)
+metrics = [
+    ("contributions", "Contributions", sum(counts), "this contribution year", "#efc48b"),
+    ("active-days", "Active days", sum(bool(c) for c in counts), "days with any activity", "#8fd3c2"),
+    ("longest-run", "Longest run", f"{longest} days", "longest daily streak", "#9bbef0"),
+    ("peak-day", "Peak day", max(counts), "contributions on one day", "#e3a6a0"),
+]
+for slug, label, value, note, accent in metrics:
+    Path("assets", f"register-{slug}.svg").write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" width="230" height="132" viewBox="0 0 230 132">
+<title>{label}: {value}. {note}.</title>
+<rect x="1" y="1" width="228" height="130" rx="14" fill="#102c35" stroke="#36565a" stroke-width="1.5"/>
+<rect x="18" y="19" width="26" height="3" rx="1.5" fill="{accent}"/>
+<circle cx="203" cy="26" r="6" fill="{accent}" opacity=".16"/><circle cx="203" cy="26" r="2.5" fill="{accent}"/>
+<text x="18" y="45" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.4" fill="#9acbbb">{label.upper()}</text>
+<text x="18" y="86" font-family="ui-sans-serif,system-ui,sans-serif" font-size="36" font-weight="700" fill="#f5e4c5">{value}</text>
+<text x="18" y="109" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#9ab3ad">{note}</text>
+</svg>
+''')
 
 recent = days[-30:]
 peak = max(1, max(c for _, c in recent))

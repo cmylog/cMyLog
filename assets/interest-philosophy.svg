@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img">
+  <title>An open book beneath a star, with columns in the background</title>
+  <defs>
+    <linearGradient id="night" x2=".8" y2="1"><stop stop-color="#0c2030"/><stop offset=".55" stop-color="#16384d"/><stop offset="1" stop-color="#2d4d55"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ffe7a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="page" x2="0" y2="1"><stop stop-color="#fff0cc"/><stop offset="1" stop-color="#d3b68b"/></linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#night)"/>
+  <g fill="#e9d4a6" opacity=".6"><circle cx="32" cy="29" r="1"/><circle cx="70" cy="49" r="1.3"/><circle cx="111" cy="22" r="1"/><circle cx="154" cy="47" r="1"/><circle cx="358" cy="32" r="1.2"/><circle cx="345" cy="78" r="1"/><circle cx="48" cy="97" r="1"/></g>
+  <!-- Distant temple -->
+  <g fill="#6e958e" opacity=".32">
+    <path d="M66 101h155l-15-15H82zM73 108h141v6H73z"/>
+    <path d="M83 114h11v63H83zm35 0h11v63h-11zm35 0h11v63h-11zm35 0h11v63h-11zm25 0h11v63h-11z"/><path d="M68 177h148v8H68z"/>
+  </g>
+  <!-- Star and light above the book -->
+  <circle cx="204" cy="77" r="50" fill="url(#lamp)"/>
+  <path d="m204 55 5.5 17 17.5 5-17.5 5-5.5 17-5.5-17-17.5-5 17.5-5z" fill="#ffe3a2"/>
+  <g fill="none" stroke="#ffe3a2" stroke-width="1.5" opacity=".55"><path d="M204 34v-10m0 107v-9m-42-35h-10m114 0h-10"/></g>
+  <!-- Ground -->
+  <path d="M0 198q90-22 200-7t200-11v40H0z" fill="#0b1b28"/>
+  <!-- Open book -->
+  <ellipse cx="204" cy="192" rx="138" ry="13" fill="#061520" opacity=".7"/>
+  <path d="M63 163q66-28 138 5 72-27 136-4l-13 33q-61-19-125 6-68-26-127-5z" fill="#765d4b" stroke="#bd9d7f" stroke-width="1.5"/>
+  <path d="M72 158q66-22 129 10v32q-65-24-124-6z" fill="url(#page)"/>
+  <path d="M328 158q-67-22-127 10v32q63-24 121-6z" fill="url(#page)"/>
+  <path d="M201 168v32" stroke="#b2946e" stroke-width="1.4"/>
+  <g fill="none" stroke="#8e795f" stroke-width="1.7" opacity=".7">
+    <path d="M90 165q45-11 91 8m-92 4q45-10 92 9m-92 4q43-8 87 8"/>
+    <path d="M217 176q49-21 94-9m-94 15q47-19 94-7m-94 14q45-17 89-6"/>
+  </g>
+  <g fill="none" stroke="#e8bf83" stroke-width="1.4" opacity=".55"><path d="M20 138q10-8 20 0t20-1"/><path d="M346 134q8-7 17-1t17-3"/></g>
+</svg>

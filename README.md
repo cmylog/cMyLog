@@ -1,13 +1,13 @@
-<img src="assets/voyager.svg" width="100%" alt="b-log_ · North Sea journal. A windswept voyager looks across a fjord toward a longship.">
+<img src="assets/voyager.svg" width="100%" alt="b-log_ · North Sea journal. A windswept traveller looks across a fjord toward a longship.">
 
 <h1 align="center">Hey, I’m b-log_ ☕</h1>
-<p align="center">Backend engineering on Fedora. I learn in public and log what sticks.</p>
+<p align="center">Backend engineering. I learn in public and write down what sticks.</p>
 <p align="center">
   <a href="https://t.me/cMyLog"><img src="assets/social-telegram.svg" height="32" alt="Telegram"></a>&nbsp;
   <a href="https://x.com/cMyLog1"><img src="assets/social-x.svg" height="32" alt="X · @cMyLog1"></a>&nbsp;
   <a href="https://github.com/cmylog"><img src="assets/social-github.svg" height="32" alt="GitHub · cmylog"></a>
 </p>
-<p align="center"><a href="#crew-card">About</a> · <a href="#my-stack">Stack</a> · <a href="#ships-register">Stats</a> · <a href="#now">Now</a> · <a href="#what-im-learning">Learning</a> · <a href="#beyond-the-terminal">Off duty</a> · <a href="#after-hours">Anime</a></p>
+<p align="center"><a href="#crew-card">About</a> · <a href="#my-stack">Stack</a> · <a href="#ships-register">Stats</a> · <a href="#what-im-working-toward">Focus</a> · <a href="#what-im-learning">Learning</a> · <a href="#beyond-the-terminal">Off duty</a> · <a href="#after-hours">After hours</a></p>
 
 ## Crew card
 
@@ -33,8 +33,7 @@ I’m working toward backend engineering — mostly Go, TypeScript, and PostgreS
 
 </td>
 <td width="46%" valign="top" align="center">
-  <img src="assets/thorfinn.svg" width="100%" alt="Original illustration of Thorfinn from Vinland Saga against a northern sea at sunset.">
-  <sub><b>Thorfinn</b> · Vinland Saga</sub>
+  <img src="assets/portrait.svg" width="100%" alt="A windswept warrior looking out over a northern sea at sunset.">
 </td>
 </tr>
 </table>
@@ -47,16 +46,26 @@ I’m working toward backend engineering — mostly Go, TypeScript, and PostgreS
 
 ## Ship’s register
 
-<img src="assets/register.svg" width="100%" alt="Four metrics from my public GitHub calendar: total contributions, active days, longest run, and busiest day.">
+<table width="100%">
+<tr>
+<td width="25%"><img src="assets/register-contributions.svg" width="100%" alt="Contributions this contribution year."></td>
+<td width="25%"><img src="assets/register-active-days.svg" width="100%" alt="Days with any GitHub activity."></td>
+<td width="25%"><img src="assets/register-longest-run.svg" width="100%" alt="Longest run of consecutive active days."></td>
+<td width="25%"><img src="assets/register-peak-day.svg" width="100%" alt="Contributions on the busiest day."></td>
+</tr>
+</table>
+
 <img src="assets/tides.svg" width="100%" alt="Line chart of my daily GitHub contributions over the last 30 days.">
 
 <sub>Pulled from my public GitHub contribution calendar and refreshed automatically.</sub>
 
-## Now
+## What I’m working toward
 
-| Building | Learning | Watching |
-| :--- | :--- | :--- |
-| Backend services in **Go** and interfaces in **TypeScript**. | **System design**, **software performance**, and how **AI agents** work. | **Vinland Saga**, one episode at a time. |
+| Focus | What that means |
+| :--- | :--- |
+| **Backend engineering** | Building reliable APIs and services with Go, TypeScript, and PostgreSQL. |
+| **System design** | Learning how services fit together before adding more moving parts. |
+| **Writing to learn** | Turning what I figure out into notes I can come back to later. |
 
 ## What I’m learning
 
@@ -73,34 +82,52 @@ I keep my notes public in **[myNotes](https://github.com/cmylog/myNotes)**. Six 
 
 ## Beyond the terminal
 
-| Anime | Countryside | Philosophy | Coffee |
-| :---: | :---: | :---: | :---: |
-| *Vinland Saga* and character-driven stories. | Open space, long walks, less noise. | Ethics, purpose, and questioning assumptions. | Always within reach. |
+<table width="100%">
+<tr>
+<td width="68%" valign="middle">
+<h3>Anime</h3>
+<p>Character-driven stories that take their time.</p>
+</td>
+<td width="32%" align="right">
+<img src="assets/interest-anime.svg" width="100%" alt="A black notebook and a red apple on a dark desk.">
+</td>
+</tr>
+<tr>
+<td width="68%" valign="middle">
+<h3>Countryside</h3>
+<p>Open space, long walks, less noise.</p>
+</td>
+<td width="32%" align="right">
+<img src="assets/interest-countryside.svg" width="100%" alt="A farmhouse among rolling green hills at sunset.">
+</td>
+</tr>
+<tr>
+<td width="68%" valign="middle">
+<h3>Philosophy</h3>
+<p>Ethics, purpose, and questioning assumptions.</p>
+</td>
+<td width="32%" align="right">
+<img src="assets/interest-philosophy.svg" width="100%" alt="An open book beneath a bright star, with a temple behind it.">
+</td>
+</tr>
+<tr>
+<td width="68%" valign="middle">
+<h3>Coffee</h3>
+<p>Always within reach.</p>
+</td>
+<td width="32%" align="right">
+<img src="assets/interest-coffee.svg" width="100%" alt="A warm cup of coffee with steam rising from it.">
+</td>
+</tr>
+</table>
 
 ## After hours
 
 <img src="assets/northbound.svg" width="100%" alt="A striped longship sail under the northern lights.">
 
-### Vinland Saga
-
-A young Norse fighter starts out chasing revenge. The story is about what happens when that reason to keep going stops making sense.
-
-| | |
-| :--- | :--- |
-| **Creator** | Makoto Yukimura |
-| **Anime** | Season 1 by Wit Studio (2019) · Season 2 by MAPPA (2023) |
-| **Watch order** | Season 1 → Season 2 |
-| **Episodes** | 24 (Season 1) + 23 (Season 2) |
-| **At the centre** | Thorfinn, son of the former warrior Thors |
-
-<details>
-<summary><b>One quote that stuck</b></summary>
-
-> “I have no enemies.”
-
-— Thorfinn
-
-</details>
+<p align="center"><sub>One quote that stuck</sub></p>
+<h1 align="center">“I have no enemies.”</h1>
+<p align="center"><b>— Thorfinn</b></p>
 
 ---
 

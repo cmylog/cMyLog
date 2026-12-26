@@ -17,10 +17,10 @@ jobs:
       - run: python3 .github/scripts/profile_cards.py
       - name: Commit updated charts
         run: |
-          if ! git diff --quiet -- assets/register.svg assets/tides.svg; then
+          if ! git diff --quiet -- assets/register-*.svg assets/tides.svg; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add assets/register.svg assets/tides.svg
+            git add assets/register-*.svg assets/tides.svg
             git commit -m 'Refresh contribution charts'
             git push
           fi
